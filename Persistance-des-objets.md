@@ -53,4 +53,6 @@ Il est important de gérer une version pour chaque objet. En effet, la structura
 
 # Bonnes pratiques
 - mettre la date de création et la date de dernière modification
+- [utiliser les containers](Docker et bdd) pour gérer la base de données lors des phases de test et de développement
+
 
