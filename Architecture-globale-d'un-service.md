@@ -27,6 +27,6 @@ Tout service doit [contrôler les accès](contr%C3%B4le-d'acc%C3%A8s) aux ressou
 
 - La persistence des objets peut se faire selon deux modalités *snapshot* ou *historique*. Dans la première c'est directement l'objet qui est sérialisé. Dans la seconde ce sont les patch successifs qui le sont. Voir les [détails ici](Persistance des objets#deux-approches-de-la-persistance).
 - La [gestion de la version](Persistance des objets#g%C3%A9rer-la-version) est un aspect important pour gérer l'évolution des schémas de données.
-- La plupart des services sont multi-tenants et doivent donc [gérer des tenants](Persistance des objets#g%C3%A9rer-les-tenants).
+- La plupart des services sont multi-tenants et doivent donc [gérer des tenants](Persistance-des-objets#gérer-les-tenants).
 
 
