@@ -1,4 +1,4 @@
-Ce wiki détaille l'[architecture](Architecture-globale-d'un-service) et les [services](services)
+Ce wiki détaille l'[architecture](Architecture-globale-d'un-service)
 
 Le développement doit suivre certaines [règles](Règles-de-développement).
 
