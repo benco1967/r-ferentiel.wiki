@@ -1,5 +1,4 @@
 L'architecture du projet est basée sur des micro-services.
-La liste des micro-services disponibles est [ici](services).
 
 ## Robustesse
 
