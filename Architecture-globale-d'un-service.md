@@ -6,7 +6,7 @@ Un service doit être robuste au pannes des autres services qu'il utilise.
 
 ## Configuration du service
 
-La [configuration d'un service](configuration%20d'un%20service) doit permettre de gérer plusieurs aspects :
+La [configuration d'un service](configuration-d'un-service) doit permettre de gérer plusieurs aspects :
 
 - le cycle de développement : test, developpement, production
 - les tenants
@@ -21,12 +21,12 @@ Le design de ces API doit être normalisé afin d'offrir la meilleure qualité d
 
 ## Contrôle d'accès
 
-Tout service doit [contrôler les accès](contr%C3%B4le-d'acc%C3%A8s) aux ressources et services qu'il expose. Cela se fait par l'intermédiaire de token [JWT](https://jwt.io/) permettant d'identifier l'auteur de l'appel à l'API et d'ainsi lui donner accès ou pas à la ressource ou fonction demandée.
+Tout service doit [contrôler les accès](Contrôle-d'accès) aux ressources et services qu'il expose. Cela se fait par l'intermédiaire de token [JWT](https://jwt.io/) permettant d'identifier l'auteur de l'appel à l'API et d'ainsi lui donner accès ou pas à la ressource ou fonction demandée.
 
 # La persistance des objets
 
 - La persistence des objets peut se faire selon deux modalités *snapshot* ou *historique*. Dans la première c'est directement l'objet qui est sérialisé. Dans la seconde ce sont les patch successifs qui le sont. Voir les [détails ici](Persistance des objets#deux-approches-de-la-persistance).
-- La [gestion de la version](Persistance des objets#g%C3%A9rer-la-version) est un aspect important pour gérer l'évolution des schémas de données.
+- La [gestion de la version](Persistance-des-objets#gérer-la-version) est un aspect important pour gérer l'évolution des schémas de données.
 - La plupart des services sont multi-tenants et doivent donc [gérer des tenants](Persistance-des-objets#gérer-les-tenants).
 
 
