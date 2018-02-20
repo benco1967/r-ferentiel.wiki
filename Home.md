@@ -2,5 +2,5 @@ Ce wiki détaille l'[architecture](Architecture-globale-d'un-service) et les [se
 
 Le développement doit suivre certaines [règles](Règles de développement).
 
-[Trucs & astuces](trucs et astuces)
+[Trucs & astuces](Trucs-et-astuces)
 
